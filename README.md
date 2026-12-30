@@ -1,4 +1,4 @@
-# WeeklyApp v1.7.1 사용법
+# WeeklyApp v1.7.2 사용법
 
 ## 1\. 실행
 - WeeklyApp.exe 를 원하는 폴더(예: 바탕화면)에 두고 더블클릭합니다.
